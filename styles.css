@@ -18,6 +18,7 @@ svg { display: block; width: 18px; height: 18px; fill: none; stroke: currentColo
 .site-nav a { display: flex; align-items: center; min-height: 44px; font-size: var(--text-sm); color: var(--color-muted); white-space: nowrap; }
 .site-nav a:hover { color: var(--color-primary); }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) var(--portrait-width); column-gap: var(--space-9); align-items: center; padding: var(--space-8) 0 var(--space-7); }
+.hero:not(:has(.portrait)) { grid-template-columns: minmax(0, 1fr); }
 .hero-heading, .hero-intro, .hero-meta, .hero-actions { grid-column: 1; }
 .hero .eyebrow { letter-spacing: 0; }
 .eyebrow { font-size: var(--text-sm); font-weight: 500; color: var(--color-primary); letter-spacing: .04em; }
