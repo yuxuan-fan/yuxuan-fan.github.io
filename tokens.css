@@ -1,0 +1,65 @@
+/* 全站设计变量：修改这里即可统一调整页面外观。 */
+:root {
+  color-scheme: light;
+  --color-bg: oklch(100% 0 0);
+  --color-surface: oklch(98% 0.004 250);
+  --color-feature: oklch(97.5% 0.009 250);
+  --color-success: oklch(40% 0.08 165);
+  --color-success-soft: oklch(96% 0.025 165);
+  --color-dark: oklch(26% 0.032 255);
+  --color-dark-muted: oklch(84% 0.018 255);
+  --color-text: oklch(26% 0.012 255);
+  --color-muted: oklch(49% 0.018 255);
+  --color-line: oklch(91% 0.009 255);
+  --color-primary: oklch(48% 0.16 252);
+  --color-primary-hover: oklch(40% 0.15 252);
+  --color-primary-soft: oklch(96% 0.018 250);
+  --color-primary-ink: oklch(100% 0 0);
+  --color-focus: oklch(53% 0.16 252);
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Microsoft YaHei", system-ui, sans-serif;
+  --font-display: var(--font-sans);
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 24px;
+  --text-display: 40px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 80px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-full: 999px;
+  --page-width: 1040px;
+  --gutter: 32px;
+  --portrait-width: 192px;
+  --portrait-height: 204px;
+  --dur-fast: 120ms;
+  --dur: 200ms;
+  --dur-sheet: 320ms;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --ease-sheet: cubic-bezier(.32, .72, 0, 1);
+  --ease-spring: cubic-bezier(.34, 1.4, .64, 1);
+}
+
+@media (max-width: 600px) {
+  :root {
+    --gutter: 24px;
+    --text-display: 32px;
+    --portrait-width: 112px;
+    --portrait-height: 128px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-sheet: 0ms;
+  }
+}
