@@ -90,6 +90,9 @@ svg { display: block; width: 18px; height: 18px; fill: none; stroke: currentColo
 .education-topline h4 { font-size: var(--text-md); font-weight: 500; }
 .education-topline time { color: var(--color-muted); font-size: var(--text-sm); font-variant-numeric: tabular-nums; }
 .education-item p { color: var(--color-muted); margin-top: var(--space-1); font-size: var(--text-sm); }
+.education-item .education-note { margin-top: var(--space-2); line-height: 1.65; }
+.education-item .education-note a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--color-line); }
+.education-item .education-note a:hover { color: var(--color-ink); text-decoration-color: currentColor; }
 .skill-group { padding-top: var(--space-4); }
 .skill-group dt { font-size: var(--text-sm); color: var(--color-muted); }
 .skill-group dd { margin-top: var(--space-1); font-size: var(--text-sm); }
