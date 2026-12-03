@@ -99,21 +99,6 @@
                   <h4 id="rabies-title">一站式狂犬接种系统重构</h4>
                   <p class="case-description">旧版偏重<strong>事后统计汇总</strong>，与门诊现场节奏脱节。本次重构顺着一线接诊动线重新设计流程，让操作记录在业务执行中同步留痕。</p>
                   <p class="role-line"><strong>我的工作</strong>现场调研 · 流程梳理 · 原型与 PRD · 方案汇报 · 研发讲解</p>
-                  <div class="case-expand">
-                    <button class="case-toggle" type="button" aria-expanded="false" aria-controls="detail-rabies">
-                      <span class="toggle-label" data-open="收起详情" data-closed="具体做了什么">具体做了什么</span>
-                      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
-                    </button>
-                    <div class="case-panel" id="detail-rabies" role="region" aria-labelledby="rabies-title" inert>
-                      <div class="case-panel-inner">
-                        <div class="case-body">
-                          <p><strong>门诊走访：</strong>实地走访多家合作医院访谈一线医护，定位出旧系统“现场处置完还要二次补录、高峰期易漏记错记”的核心痛点。</p>
-                          <p><strong>流程串联：</strong>将接诊登记、伤口处置、疫苗接种与随访串联成闭环，把合规留痕自然嵌入每一步操作中，减少跨页面重复录入。</p>
-                          <p><strong>方案推进：</strong>独立完成业务流程图、高保真原型与 PRD，向总部汇报重构方案并完成研发需求交底。</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
                 </article>
 
                 <article class="career-project" aria-labelledby="agent-title">
@@ -123,21 +108,6 @@
                   <h4 id="agent-title">智慧问诊与辅助推荐 Agent</h4>
                   <p class="case-description">针对多系统数据分散与医疗场景的严谨性要求，通过 <strong>MCP 网关</strong>接入业务接口，结合 Dify 工作流与知识库输出有据可查的辅助建议。</p>
                   <p class="role-line"><strong>我的工作</strong>MCP 网关设计 · Dify 工作流 · RAG 知识库 · 意图路由</p>
-                  <div class="case-expand">
-                    <button class="case-toggle" type="button" aria-expanded="false" aria-controls="detail-agent">
-                      <span class="toggle-label" data-open="收起详情" data-closed="方案怎么设计">方案怎么设计</span>
-                      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
-                    </button>
-                    <div class="case-panel" id="detail-agent" role="region" aria-labelledby="agent-title" inert>
-                      <div class="case-panel-inner">
-                        <div class="case-body">
-                          <p><strong>网关解耦：</strong>设计 MCP 适配网关将各业务系统的查询接口封装为标准工具，按问诊模板编排调用顺序，避免多系统硬编码耦合。</p>
-                          <p><strong>多轮工作流：</strong>在 Dify 中串联特征提取、检索改写与 RAG 召回；通过意图路由区分首次生成、资料变更与普通追问，复用会话结果提升响应速度。</p>
-                          <p><strong>可控兜底：</strong>约定带依据的结构化输出，遇到缺失或异常信息主动触发就地追问，最终建议由医生确认或修改，保证全流程可追溯。</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
                 </article>
               </div>
             </div>
@@ -228,24 +198,7 @@
   </footer>
 
   <script>
-    // 1. 项目卡片独立平滑展开/收起（解决隔壁卡片被同步拉高留白的问题）
-    document.querySelectorAll('.case-toggle').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const expanded = btn.getAttribute('aria-expanded') === 'true';
-        const next = !expanded;
-        const wrap = btn.closest('.case-expand');
-        const panel = wrap ? wrap.querySelector('.case-panel') : null;
-        const label = btn.querySelector('.toggle-label');
-        btn.setAttribute('aria-expanded', String(next));
-        if (wrap) wrap.classList.toggle('is-open', next);
-        if (panel) panel.toggleAttribute('inert', !next);
-        if (label) {
-          label.textContent = next ? label.dataset.open : label.dataset.closed;
-        }
-      });
-    });
-
-    // 2. 顶部导航当前区块高亮
+    // 顶部导航当前区块高亮
     const navLinks = new Map();
     document.querySelectorAll('.site-nav a[data-nav]').forEach((link) => {
       navLinks.set(link.dataset.nav, link);
@@ -282,7 +235,7 @@
     }, { passive: true });
     updateNav();
 
-    // 3. 一键复制邮箱
+    // 一键复制邮箱
     const copyBtn = document.querySelector('.copy-btn');
     if (copyBtn && navigator.clipboard) {
       let timer = null;
