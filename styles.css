@@ -111,9 +111,9 @@ svg { display: block; width: 18px; height: 18px; fill: none; stroke: currentColo
 }
 
 @media (max-width: 600px) {
-  html { scroll-padding-top: 108px; }
-  .content-section { scroll-margin-top: 108px; }
-  .site-header-inner { flex-wrap: wrap; min-height: 0; padding-top: var(--space-2); gap: 0; }
+  html { scroll-padding-top: 100px; }
+  .content-section { scroll-margin-top: 100px; }
+  .site-header-inner { flex-wrap: wrap; min-height: 0; padding-top: 0; gap: 0; }
   .brand { width: 100%; }
   .site-nav { justify-content: space-between; width: 100%; gap: var(--space-2); }
   .site-nav a { min-width: 44px; }
