@@ -89,7 +89,7 @@
               <img class="career-logo" src="assets/logo-shensu.png" alt="沈苏科技标志" width="40" height="40">
               <div class="career-title"><h3>沈苏科技</h3><span>产品经理</span></div>
             </div>
-            <p class="career-description">面向疾控与医疗机构提供业务系统，负责需求分析、流程梳理、原型与 PRD 设计，协同研发团队推进落地；同时参与政务信息化项目申报，并探索 AI 工作流在医疗业务场景中的应用。</p>
+            <p class="career-description">面向疾控与医疗机构提供业务系统，负责需求分析、流程梳理、原型与 PRD 设计、方案汇报及研发需求讲解，并参与政务信息化项目申报与 AI 工作流探索。</p>
 
             <div class="career-projects">
               <div class="career-project-grid">
@@ -98,31 +98,29 @@
                     <span class="case-category">医疗信息化 / 产品重构</span>
                   </div>
                   <h4 id="rabies-title">一站式狂犬接种系统重构</h4>
-                  <p class="case-description">旧系统主要做<strong>事后记录和统计</strong>，与门诊实际流程衔接不足。本次重构聚焦于补全<strong>业务过程中的操作记录留痕</strong>，负责调研、流程梳理与产品设计。</p>
-                  <p class="role-line"><strong>我的工作</strong>现场调研 · 流程梳理 · 原型与 PRD · 方案汇报 · 研发需求讲解</p>
+                  <p class="case-description">旧系统重<strong>事后统计</strong>、轻现场执行，导致作业与录入割裂。本次重构从一线作业流程出发，串联接诊、处置、接种、随访全链路实现同步留痕与闭环。</p>
+                  <p class="role-line"><strong>我的工作</strong>需求调研 · 流程梳理 · 原型与 PRD · 方案汇报 · 研发需求讲解</p>
                   <details class="case-details">
                     <summary>具体做了什么<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
                     <div class="case-body">
-                      <p><strong>现场调研：</strong>在当地办事处协助联络下，实地走访多家合作医院，独立完成现场访谈与业务流程梳理。</p>
-                      <p><strong>产品设计：</strong>围绕过程留痕方向重新梳理系统流程，独立完成原型和 PRD，并向总部汇报重构方案。</p>
-                      <p><strong>目前进度：</strong>已向研发团队讲解需求，项目进入研发阶段。</p>
+                      <p><strong>需求调研：</strong>实地走访多家合作医院，完成一线访谈与业务流程梳理，定位原有 SaaS 重事后统计、轻现场执行导致“作业与录入割裂、重复录入且易漏错”的核心痛点。</p>
+                      <p><strong>产品设计：</strong>从一线作业流程出发重构系统逻辑，串联接诊、处置、接种、随访全链路实现同步留痕与闭环；完成原型、PRD 设计、方案汇报及研发需求讲解。</p>
                     </div>
                   </details>
                 </article>
 
                 <article class="career-project" aria-labelledby="agent-title">
                   <div class="case-topline">
-                    <span class="case-category">AI 应用 / 工作流设计</span>
+                    <span class="case-category">AI 应用 / Workflow + MCP</span>
                   </div>
-                  <h4 id="agent-title">疫苗处方辅助推荐 Agent</h4>
-                  <p class="case-description">用 Dify 搭建的疫苗处方辅助工作流。根据患者资料检索知识库，整理出供医生参考的结构化建议，支持多轮追问。</p>
-                  <p class="role-line"><strong>我的工作</strong>Dify 工作流 · 提示词 · RAG 知识库 · 意图路由</p>
+                  <h4 id="agent-title">智慧问诊与辅助推荐 Agent（Workflow + MCP）</h4>
+                  <p class="case-description">针对多系统数据割裂与严肃场景可控性要求，设计 MCP 适配网关封装业务接口，并结合 Dify 工作流与 RAG 知识库实现可解释、可追溯的辅助推荐。</p>
+                  <p class="role-line"><strong>我的工作</strong>MCP 网关设计 · 工作流编排 · RAG 知识库 · 意图路由</p>
                   <details class="case-details">
-                    <summary>工作流怎么运行<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+                    <summary>架构与交互设计<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
                     <div class="case-body">
-                      <p><strong>生成建议：</strong>先分析患者资料，再生成检索问题、查询知识库，最后整理参考建议。</p>
-                      <p><strong>区分提问：</strong>通过意图路由区分首次生成、患者资料变更和上下文追问。</p>
-                      <p><strong>保留结果：</strong>用会话变量保存已有建议，普通追问直接基于上次结果回答，避免重复执行完整流程。</p>
+                      <p><strong>架构设计：</strong>针对多业务系统数据割裂与硬编码耦合问题，设计 MCP 适配网关将各业务接口封装为标准 MCP Tool 并支持模板化编排；结合 Dify 工作流与 RAG 知识库，串联特征提取、检索改写与结构化推荐流程。</p>
+                      <p><strong>可控与交互：</strong>定义带依据的结构化事实输出契约，通过意图路由与会话变量管理多轮追问并避免重复生成；对缺失或异常项触发就地追问，保留人工最终确认与覆盖机制，确保严肃场景下结论可解释、全流程可追溯。</p>
                     </div>
                   </details>
                 </article>
@@ -138,24 +136,24 @@
               <img class="career-logo" src="assets/logo-tongcheng.png" alt="同程旅行标志" width="40" height="40">
               <div class="career-title"><h3>同程旅行</h3><span>产品经理（实习）</span></div>
             </div>
-            <p class="career-description">参与连锁酒店云 PMS 系统产品迭代与 AI 场景落地，覆盖需求排期、评审、开发与上线全流程。</p>
+            <p class="career-description">参与连锁酒店 PMS 系统迭代，主责 OTA 平台与酒店间的渠道直连业务，覆盖需求排期、评审、开发与上线全流程。</p>
 
             <div class="career-projects">
               <div class="career-project-grid">
                 <article class="career-project" aria-labelledby="pms-title">
                   <div class="case-topline">
-                    <span class="case-category">酒店 PMS / 需求与调研</span>
+                    <span class="case-category">酒店 PMS / 渠道直连</span>
                   </div>
-                  <h4 id="pms-title">云 PMS 迭代与客户调研</h4>
-                  <p class="case-description">梳理酒店运营需求，输出 PRD 与原型设计；线下实地走访酒店集团，面向管理层、店长、财务开展多层级访谈并输出调研报告。</p>
+                  <h4 id="pms-title">PMS 渠道直连迭代</h4>
+                  <p class="case-description">负责 OTA 订单直连模块的日常功能迭代，完成需求分析、PRD 撰写与原型设计；结合一线客诉排查直连链路问题，推动系统稳定性与业务流程优化。</p>
                 </article>
 
                 <article class="career-project" aria-labelledby="hotel-ai-title">
                   <div class="case-topline">
-                    <span class="case-category">AI 场景落地 / 流程拆解</span>
+                    <span class="case-category">客户调研 / AI 评估</span>
                   </div>
-                  <h4 id="hotel-ai-title">酒店 AI 提效需求落地</h4>
-                  <p class="case-description">结合一线调研梳理业务流程，将酒店方的模糊 AI 提效诉求拆解为可落地的产品功能，推动 AI 能力融入酒店日常运营。</p>
+                  <h4 id="hotel-ai-title">客户调研与 AI 场景评估</h4>
+                  <p class="case-description">实地走访酒店集团，面向管理层、店长及财务开展多层级客户访谈；针对酒店高频关注的周边竞对调价等 AI 诉求，从数据合规、信息安全及 PMS 产品边界角度完成可行性评估并输出调研报告。</p>
                 </article>
               </div>
             </div>
@@ -167,17 +165,17 @@
           <div>
             <div class="career-heading">
               <img class="career-logo" src="assets/logo-mininglamp.png" alt="明略科技标志" width="40" height="40">
-              <div class="career-title"><h3>明略科技</h3><span>解决方案（实习）</span></div>
+              <div class="career-title"><h3>明略科技</h3><span>产品经理（实习）</span></div>
             </div>
-            <p class="career-description">负责连锁餐饮 SaaS 平台的售前支持与交付跟进，保障客户项目按期上线与运营团队快速上手。</p>
+            <p class="career-description">参与连锁餐饮 SaaS 平台的需求分析、竞品调研与功能迭代跟进，推动客户需求落地与产品上线交付。</p>
 
             <div class="career-projects">
               <article class="career-project" aria-labelledby="saas-title">
                 <div class="case-topline">
-                  <span class="case-category">餐饮 SaaS / 售前与交付</span>
+                  <span class="case-category">餐饮 SaaS / 方案与迭代</span>
                 </div>
-                <h4 id="saas-title">连锁餐饮 SaaS 营销方案与交付支持</h4>
-                <p class="case-description">针对客户需求输出定制化营销流程优化方案，围绕迭代功能开展竞品调研并推动新功能落地；编写产品操作手册、提供使用培训并解答售后问题。</p>
+                <h4 id="saas-title">连锁餐饮 SaaS 营销方案与产品迭代</h4>
+                <p class="case-description">对接客户营销业务诉求，输出流程优化与产品方案；围绕迭代需求开展竞品调研，跟进研发实现并保障新功能按期上线；编写产品操作手册并协助客户运营团队快速上手。</p>
               </article>
             </div>
           </div>
