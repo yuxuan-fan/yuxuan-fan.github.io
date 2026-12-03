@@ -52,9 +52,9 @@
 
     <div class="domain-strip" aria-label="接触过的业务">
       <span class="strip-label">接触过的业务</span>
-      <span>医疗信息化</span>
-      <span>酒店 PMS</span>
-      <span>餐饮 SaaS</span>
+      <span class="strip-tag">医疗信息化</span>
+      <span class="strip-tag">酒店 PMS</span>
+      <span class="strip-tag">餐饮 SaaS</span>
     </div>
 
     <section class="content-section" id="education" aria-labelledby="education-title">
@@ -98,7 +98,7 @@
                   </div>
                   <h4 id="rabies-title">一站式狂犬接种系统重构</h4>
                   <p class="case-description">旧版偏重<strong>事后统计汇总</strong>，与门诊现场节奏脱节。本次重构顺着一线接诊动线重新设计流程，让操作记录在业务执行中同步留痕。</p>
-                  <p class="role-line"><strong>我的工作</strong>现场调研 · 流程梳理 · 原型与 PRD · 方案汇报 · 研发讲解</p>
+                  <p class="role-line"><strong>我的工作</strong><span class="chip">现场调研</span><span class="chip">流程梳理</span><span class="chip">原型与 PRD</span><span class="chip">方案汇报</span><span class="chip">研发讲解</span></p>
                 </article>
 
                 <article class="career-project" aria-labelledby="agent-title">
@@ -107,7 +107,7 @@
                   </div>
                   <h4 id="agent-title">智慧问诊与辅助推荐 Agent</h4>
                   <p class="case-description">针对多系统数据分散与医疗场景的严谨性要求，通过 <strong>MCP 网关</strong>接入业务接口，结合 Dify 工作流与知识库输出有据可查的辅助建议。</p>
-                  <p class="role-line"><strong>我的工作</strong>MCP 网关设计 · Dify 工作流 · RAG 知识库 · 意图路由</p>
+                  <p class="role-line"><strong>我的工作</strong><span class="chip">MCP 网关设计</span><span class="chip">Dify 工作流</span><span class="chip">RAG 知识库</span><span class="chip">意图路由</span></p>
                 </article>
               </div>
             </div>
@@ -182,12 +182,13 @@
 
     <section class="contact-section" id="contact" aria-labelledby="contact-title">
       <div>
+        <p class="eyebrow">04 · CONTACT</p>
         <h2 id="contact-title">联系我</h2>
         <p>如有岗位机会或业务交流，欢迎随时通过邮件联系。</p>
       </div>
       <div class="contact-links">
         <button class="copy-btn" type="button" data-email="fanyx@e.gzhu.edu.cn">复制邮箱</button>
-        <a href="mailto:fanyx@e.gzhu.edu.cn">fanyx@e.gzhu.edu.cn<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        <a class="contact-mail" href="mailto:fanyx@e.gzhu.edu.cn">fanyx@e.gzhu.edu.cn<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
       </div>
     </section>
   </main>
@@ -213,7 +214,8 @@
       if (window.innerHeight + scrollY >= doc.scrollHeight - 24) {
         current = 'contact';
       } else {
-        const line = scrollY + 132;
+        // 章节顶部进入视口 30% 处即切换高亮，避免导航落后半拍
+        const line = scrollY + Math.max(112, Math.round(window.innerHeight * 0.3));
         for (const sec of sections) {
           if (sec.offsetTop <= line) current = sec.id;
         }
@@ -233,6 +235,7 @@
         });
       }
     }, { passive: true });
+    window.addEventListener('resize', updateNav, { passive: true });
     updateNav();
 
     // 一键复制邮箱
